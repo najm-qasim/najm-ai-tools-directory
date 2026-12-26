@@ -2,6 +2,10 @@
 
 دليل عربي بسيط وسريع لأدوات الذكاء الاصطناعي لصناعة الفيديوهات، مصنّفة حسب هدفك، من مشروع **NAJM | نجم** لخدمة صناع المحتوى العرب.
 
+> 🌐 **جرّب الموقع الحي الآن:** [https://najm-qasim.github.io/najm-ai-tools-directory/](https://najm-qasim.github.io/najm-ai-tools-directory/)
+>
+> 🌐 **Try the live site:** [https://najm-qasim.github.io/najm-ai-tools-directory/](https://najm-qasim.github.io/najm-ai-tools-directory/)
+
 > ⚠️ تختلف إمكانيات الأدوات وخططها المجانية والمدفوعة، وليست جميعها تولّد المشاهد بالطريقة نفسها. تحقق دائماً من حدود الخطة المجانية في موقع الأداة قبل الاعتماد عليها.
 
 ## ما المشروع؟
