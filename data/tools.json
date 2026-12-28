@@ -202,4 +202,12 @@
     "description_ar": "نموذج ذكاء اصطناعي صيني للمحادثة والمساعدة",
     "url": "https://www.kimi.com"
   }
+,
+{
+  "name": "LobbyClip",
+  "name_ar": "لوبي كليب",
+  "category": "video",
+  "description_ar": "يحوّل صورتين إلى مقاطع فيديو قصيرة بأسلوب Hotel Lobby للأصدقاء والأزواج والحيوانات الأليفة",
+  "url": "https://www.lobbyclip.com/"
+}
 ]
